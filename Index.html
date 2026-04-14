@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegEx TOC Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Theory of Automata: RegEx Tool</h1>
+        
+        <div class="palette">
+            <button onclick="addToRegEx('∪')">∪ (OR)</button>
+            <button onclick="addToRegEx('*')">* (Kleene)</button>
+            <button onclick="addToRegEx('(')">(</button>
+            <button onclick="addToRegEx(')')">)</button>
+            <button onclick="addToRegEx('ε')">ε (Epsilon)</button>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="regexInput" placeholder="Enter RegEx (e.g., (a∪b)*abb)">
+            <button class="primary-btn" onclick="generateStrings()">Generate Strings</button>
+        </div>
+
+        <div class="equivalence-section">
+            <h3>Equivalence Verifier</h3>
+            <input type="text" id="regex1" placeholder="First RegEx">
+            <input type="text" id="regex2" placeholder="Second RegEx">
+            <button class="secondary-btn" onclick="checkEquivalence()">Verify Equivalence</button>
+            <p id="equivalenceResult"></p>
+        </div>
+
+        <div class="output-section">
+            <h3>Generated Strings (Language L):</h3>
+            <ul id="stringList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
